@@ -1,0 +1,7 @@
+npm init -y
+
+2-Instalar as dependencias
+npm i cors
+npm i express
+npm i axios
+npm i nodemon
